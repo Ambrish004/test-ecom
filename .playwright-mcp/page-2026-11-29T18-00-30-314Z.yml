@@ -1,0 +1,17 @@
+- generic [ref=e555]:
+  - generic [ref=e556]: Swag Labs
+  - main [ref=e557]:
+    - form "Login" [ref=e561]:
+      - textbox "Username" [ref=e563]
+      - textbox "Password" [ref=e565]
+      - alert [ref=e578]:
+        - button "Dismiss error" [ref=e579] [cursor=pointer]
+        - text: "Epic sadface: Username is required"
+      - button "Login" [active] [ref=e567] [cursor=pointer]
+    - generic [ref=e569]:
+      - generic [ref=e570]:
+        - heading "Accepted usernames are:" [level=4] [ref=e571]
+        - text: standard_userlocked_out_userproblem_userperformance_glitch_usererror_uservisual_user
+      - generic [ref=e572]:
+        - heading "Password for all users:" [level=4] [ref=e573]
+        - text: secret_sauce
