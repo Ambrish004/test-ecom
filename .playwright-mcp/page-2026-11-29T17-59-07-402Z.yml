@@ -1,0 +1,30 @@
+- generic [ref=e254]:
+  - generic [ref=e255]:
+    - banner [ref=e256]:
+      - generic [ref=e257]:
+        - generic [ref=e258]:
+          - button "Open Menu" [ref=e259] [cursor=pointer]
+          - img "Open Menu" [ref=e260]
+        - generic [ref=e261]: Swag Labs
+        - button "Cart, empty" [ref=e264]
+      - generic [ref=e265]: Your Cart
+    - main [ref=e267]:
+      - generic [ref=e268]:
+        - generic [ref=e269]:
+          - generic [ref=e270]: QTY
+          - generic [ref=e271]: Description
+        - generic [ref=e272]:
+          - button "Continue Shopping" [ref=e273] [cursor=pointer]
+          - button "Checkout" [ref=e274] [cursor=pointer]
+  - contentinfo [ref=e275]:
+    - list [ref=e276]:
+      - listitem [ref=e277]:
+        - link "X" [ref=e278] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e279]:
+        - link "Facebook" [ref=e280] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e281]:
+        - link "LinkedIn" [ref=e282] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e283]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
